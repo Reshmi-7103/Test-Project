@@ -59,7 +59,7 @@ export default function ResearchSupport() {
                 aria-label="Copy coupon code"
               >
                 <Image
-                  src="/images/copy-icon.png"
+                  src="/images/Copy-icon.png"
                   alt="Copy"
                   width={22}
                   height={22}

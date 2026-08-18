@@ -21,7 +21,7 @@ export default function Testimonials() {
             {/* User 1 */}
             <div className="user-card">
               <Image
-                src="/images/user1.png"
+                src="/images/User1.png"
                 alt="User 1"
                 fill
                 className="user-image"
