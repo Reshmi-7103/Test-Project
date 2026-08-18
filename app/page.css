@@ -1,0 +1,1819 @@
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  width: 100%;
+  background: #ffffff;
+}
+
+
+/* =========================
+   TOP HEADER
+========================= */
+
+.top-header {
+  width: 100%;
+  min-height: 60px;
+  background: #ffffff;
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1400px;
+  min-height: 60px;
+
+  margin: 0 auto;
+  padding: 0 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+
+/* Logo */
+
+.enago-logo {
+  width: 155px;
+  height: auto;
+
+  object-fit: contain;
+  flex-shrink: 1;
+}
+
+
+/* =========================
+   HEADER ACTION BUTTONS
+========================= */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 7px;
+
+  flex-shrink: 1;
+}
+
+.header-actions button {
+  height: 34px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+
+  background: #ffffff;
+
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+}
+
+
+/* Contact */
+
+.contact-btn {
+  gap: 7px;
+}
+
+.contact-btn img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.contact-btn .arrow {
+  font-size: 15px;
+  line-height: 1;
+}
+
+
+/* Login */
+
+.login-btn {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Blue button */
+
+.order-btn {
+  background: #1688d4 !important;
+
+  color: #ffffff;
+
+  border: none !important;
+
+  font-weight: 700;
+}
+
+
+/* =========================
+   THREE DOT BUTTON
+========================= */
+
+.mobile-menu-btn {
+  display: none;
+
+  flex-shrink: 0;
+
+  width: 36px;
+  height: 36px;
+
+  border: none;
+  background: transparent;
+
+  color: #333333;
+
+  font-size: 28px;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   DESKTOP NAVIGATION
+========================= */
+
+.navigation {
+  width: 100%;
+  height: 35px;
+
+  background: #444444;
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1250px;
+  height: 100%;
+
+  margin: 0 auto;
+  padding: 0 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-container a {
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 0 12px;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  text-decoration: none;
+}
+
+.nav-container a span {
+  color: #e5b82f;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  line-height: 1;
+}
+
+.nav-container .home-icon {
+  padding-left: 5px;
+  padding-right: 18px;
+}
+
+.home-icon img {
+  width: 25px;
+  height: 25px;
+
+  object-fit: contain;
+}
+
+.nav-container .active {
+  color: #f0c22c;
+  font-weight: 700;
+}
+
+
+/* =========================
+   SIDEBAR OVERLAY
+========================= */
+
+.sidebar-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 1000;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  visibility: hidden;
+  opacity: 0;
+
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.sidebar-overlay.show {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  width: 310px;
+  max-width: 85vw;
+  height: 100vh;
+
+  background: #ffffff;
+
+  transform: translateX(100%);
+
+  transition: transform 0.3s ease;
+
+  box-shadow: -5px 0 18px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+
+/* =========================
+   SIDEBAR HEADER
+========================= */
+
+.sidebar-header {
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 22px;
+
+  background: #444444;
+
+  color: #ffffff;
+
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.sidebar-header button {
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+
+  color: #ffffff;
+
+  font-size: 28px;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   SIDEBAR LINKS
+========================= */
+
+.sidebar-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-links a {
+  min-height: 70px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 22px;
+
+  color: #333333;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.sidebar-links a:hover {
+  background: #f3f3f3;
+}
+
+
+/* Sidebar Home */
+
+.sidebar-home {
+  gap: 10px;
+}
+
+.sidebar-home img {
+  width: 18px;
+  height: 18px;
+
+  object-fit: contain;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1100px) {
+
+  .header-container {
+    padding: 0 25px;
+    gap: 12px;
+  }
+
+  .enago-logo {
+    width: 145px;
+  }
+
+  .header-actions {
+    gap: 5px;
+  }
+
+  .header-actions button {
+    padding: 0 9px;
+    font-size: 11px;
+  }
+
+  .nav-container a {
+    padding: 0 7px;
+    font-size: 11px;
+  }
+}
+
+
+/* =========================
+   SMALL TABLET
+========================= */
+
+@media (max-width: 850px) {
+
+  .header-container {
+    padding: 0 18px;
+  }
+
+  .enago-logo {
+    width: 135px;
+  }
+
+  /* Horizontal navbar becomes menu */
+
+  .navigation {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Keep ALL buttons visible */
+
+  .header-actions {
+    margin-left: auto;
+    gap: 5px;
+  }
+
+  .contact-btn,
+  .login-btn,
+  .order-btn {
+    display: flex;
+  }
+
+  .header-actions button {
+    height: 32px;
+
+    padding: 0 8px;
+
+    font-size: 10px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .header-container {
+    padding: 8px 12px;
+
+    gap: 8px;
+  }
+
+  .enago-logo {
+    width: 120px;
+  }
+
+  .header-actions {
+    gap: 4px;
+  }
+
+  .header-actions button {
+    height: 30px;
+
+    padding: 0 6px;
+
+    font-size: 9px;
+  }
+
+  .contact-btn {
+    gap: 4px;
+  }
+
+  .contact-btn img {
+    width: 13px;
+    height: 13px;
+  }
+
+  .contact-btn .arrow {
+    font-size: 12px;
+  }
+
+  .mobile-menu-btn {
+    width: 32px;
+    height: 32px;
+
+    font-size: 25px;
+  }
+}
+
+
+/* =========================
+   VERY SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+  .top-header {
+    min-height: 100px;
+  }
+
+  .header-container {
+    min-height: 100px;
+
+    padding: 8px 12px;
+
+    display: grid;
+
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 42px 38px;
+
+    gap: 4px 8px;
+  }
+
+  .enago-logo {
+    width: 115px;
+
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .mobile-menu-btn {
+    grid-column: 2;
+    grid-row: 1;
+
+    align-self: center;
+  }
+
+  /*
+     Buttons get their own row.
+     This prevents them from moving upward.
+  */
+
+  .header-actions {
+    grid-column: 1 / 3;
+    grid-row: 2;
+
+    width: 100%;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+  }
+
+  .header-actions button {
+    height: 30px;
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 0 5px;
+
+    font-size: 9px;
+  }
+
+  .contact-btn,
+  .login-btn,
+  .order-btn {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contact-btn img {
+    width: 12px;
+    height: 12px;
+  }
+
+  .mobile-menu-btn {
+    font-size: 26px;
+  }
+
+  /* Sidebar */
+
+  .sidebar {
+    width: 290px;
+  }
+
+  .sidebar-links a {
+    min-height: 62px;
+
+    padding: 0 20px;
+
+    font-size: 14px;
+  }
+}
+
+
+
+
+/* ------------------------------------------------------------------------- */
+/* =========================================================
+   HERO - COMPLETE CSS
+========================================================= */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+
+  overflow: hidden;
+
+  background: #fffdf5;
+}
+
+
+/* =========================================================
+   PEOPLE IMAGE
+========================================================= */
+
+.hero-people {
+  position: absolute !important;
+
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: auto !important;
+
+  width: 54% !important;
+  height: 100% !important;
+
+  object-fit: cover;
+  object-position: center;
+
+  opacity: 0.90 !important;
+
+  /* Makes the people image darker */
+  filter: brightness(0.72);
+
+  z-index: 1;
+}
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.hero-content {
+  position: relative;
+
+  z-index: 3;
+
+  width: 100%;
+  max-width: 1080px;
+
+  height: 100%;
+
+  margin: 0 auto;
+
+  padding: 34px 0;
+}
+
+
+/* =========================================================
+   MAIN HEADING
+========================================================= */
+
+.hero-content h1 {
+  margin: 0 0 12px;
+
+  color: #111111;
+
+  font-size: 34px;
+  font-weight: 700;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================================
+   SECOND HEADING
+========================================================= */
+
+.hero-content h2 {
+  margin: 0;
+
+  color: #222222;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  line-height: 1.55;
+}
+
+
+/* =========================================================
+   A-PRAS CONTENT
+========================================================= */
+
+.apras-content {
+  position: relative;
+
+  z-index: 4;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 35px;
+
+  /*
+    Keep the A-PRAS area on the left
+    so it doesn't collide with people image.
+  */
+  width: 52%;
+
+  margin-top: 26px;
+}
+
+
+/* =========================================================
+   A-PRAS LOGO
+========================================================= */
+
+.apras-logo {
+  width: 145px;
+  height: 145px;
+
+  object-fit: contain;
+
+  flex: 0 0 auto;
+}
+
+
+/* =========================================================
+   BLUE GRADIENT DESCRIPTION
+========================================================= */
+
+.apras-description {
+  position: relative;
+
+  z-index: 5;
+
+  display: flex;
+
+  align-items: center;
+
+  min-width: 0;
+  min-height: 62px;
+
+  padding: 12px 18px;
+
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(225, 247, 248, 0.55) 18%,
+    rgba(185, 238, 241, 0.95) 50%,
+    rgba(225, 247, 248, 0.55) 82%,
+    rgba(255, 255, 255, 0) 100%
+  );
+
+  color: #333333;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   GLOBE
+========================================================= */
+
+.hero-globe {
+  position: absolute;
+
+  z-index: 2;
+
+  top: 5px;
+  right: 10%;
+
+  width: 450px !important;
+  height: 450px !important;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1400px) {
+
+  .hero {
+    height: 400px;
+  }
+
+  .hero-content {
+    max-width: 1080px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content h2 {
+    font-size: 19px;
+  }
+
+  .hero-people {
+    width: 55% !important;
+
+    opacity: 0.92 !important;
+
+    filter: brightness(0.72);
+  }
+
+  .hero-globe {
+    width: 470px !important;
+    height: 470px !important;
+
+    top: -20px;
+    right: 9%;
+  }
+}
+
+
+/* =========================================================
+   LAPTOP
+========================================================= */
+
+@media (max-width: 1150px) {
+
+  .hero {
+    height: 390px;
+  }
+
+  .hero-content {
+    max-width: 90%;
+
+    padding: 32px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-content h2 {
+    font-size: 17px;
+  }
+
+  .hero-people {
+    width: 53% !important;
+
+    opacity: 0.90 !important;
+
+    filter: brightness(0.72);
+  }
+
+  .hero-globe {
+    width: 390px !important;
+    height: 390px !important;
+
+    top: 5px;
+    right: 3%;
+  }
+
+  .apras-content {
+    width: 50%;
+
+    gap: 22px;
+  }
+
+  .apras-logo {
+    width: 125px;
+    height: 125px;
+  }
+
+  .apras-description {
+    min-height: 58px;
+
+    padding: 10px 14px;
+
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================================
+   TABLET
+   A-PRAS DESCRIPTION GOES BELOW LOGO
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .apras-content {
+    width: 45%;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 10px;
+  }
+
+  .apras-logo {
+    width: 115px;
+    height: 115px;
+  }
+
+  .apras-description {
+    width: 100%;
+
+    min-height: 58px;
+
+    justify-content: center;
+
+    text-align: center;
+  }
+
+  .hero-globe {
+    width: 360px !important;
+    height: 360px !important;
+
+    top: 20px;
+    right: 2%;
+  }
+}
+
+
+/* =========================================================
+   FULL BACKGROUND MODE
+   <= 850px
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .hero {
+    position: relative;
+
+    width: 100%;
+
+    /*
+      IMPORTANT:
+      No fixed height.
+      No huge min-height.
+    */
+    height: auto;
+
+    min-height: 0;
+
+    overflow: hidden;
+
+    background: #fffdf5;
+  }
+
+
+  /* =======================================================
+     PEOPLE IMAGE = FULL HERO BACKGROUND
+  ======================================================= */
+
+  .hero-people {
+    position: absolute !important;
+
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    /*
+      Same darkness everywhere.
+      No left/right fade.
+    */
+    opacity: 0.88 !important;
+
+    filter: brightness(0.72);
+
+    z-index: 1;
+  }
+
+
+  /* =======================================================
+     CONTENT ABOVE IMAGE
+  ======================================================= */
+
+  .hero-content {
+    position: relative;
+
+    z-index: 3;
+
+    width: 100%;
+    max-width: 100%;
+
+    height: auto;
+
+    margin: 0;
+
+    /*
+      Small bottom padding so there isn't
+      a huge empty area below blue box.
+    */
+    padding: 35px 25px 30px;
+
+    text-align: center;
+  }
+
+
+  /* =======================================================
+     HEADING
+  ======================================================= */
+
+  .hero-content h1 {
+    margin: 0 0 12px;
+
+    font-size: 29px;
+
+    line-height: 1.4;
+  }
+
+
+  /* =======================================================
+     SUB HEADING
+  ======================================================= */
+
+  .hero-content h2 {
+    margin: 0;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+  }
+
+
+  /* =======================================================
+     A-PRAS
+  ======================================================= */
+
+  .apras-content {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-top: 25px;
+  }
+
+
+  /* =======================================================
+     A-PRAS LOGO
+  ======================================================= */
+
+  .apras-logo {
+    width: 120px;
+    height: 120px;
+
+    object-fit: contain;
+  }
+
+
+  /* =======================================================
+     BLUE GRADIENT
+  ======================================================= */
+
+  .apras-description {
+    width: 100%;
+
+    max-width: 600px;
+
+    min-height: 60px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 15px;
+
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.18) 0%,
+      rgba(220, 247, 248, 0.75) 20%,
+      rgba(180, 237, 241, 0.96) 50%,
+      rgba(220, 247, 248, 0.75) 80%,
+      rgba(255, 255, 255, 0.18) 100%
+    );
+
+    color: #333333;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    text-align: center;
+  }
+
+
+  /* =======================================================
+     GLOBE HIDDEN
+  ======================================================= */
+
+  .hero-globe {
+    display: none !important;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .hero {
+    width: 100%;
+
+    height: auto;
+
+    min-height: 0;
+
+    overflow: hidden;
+  }
+
+
+  /* =======================================================
+     PEOPLE IMAGE
+  ======================================================= */
+
+  .hero-people {
+    position: absolute !important;
+
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    opacity: 0.88 !important;
+
+    filter: brightness(0.72);
+
+    z-index: 1;
+  }
+
+
+  /* =======================================================
+     CONTENT
+  ======================================================= */
+
+  .hero-content {
+    width: 100%;
+
+    height: auto;
+
+    margin: 0;
+
+    padding: 25px 14px 28px;
+
+    text-align: center;
+  }
+
+
+  /* =======================================================
+     MAIN HEADING
+  ======================================================= */
+
+  .hero-content h1 {
+    margin: 0 0 10px;
+
+    font-size: 24px;
+
+    line-height: 1.4;
+  }
+
+
+  /* =======================================================
+     SECOND HEADING
+  ======================================================= */
+
+  .hero-content h2 {
+    margin: 0;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+  }
+
+
+  /* =======================================================
+     A-PRAS
+  ======================================================= */
+
+  .apras-content {
+    width: 100%;
+
+    margin-top: 22px;
+
+    gap: 12px;
+  }
+
+
+  /* =======================================================
+     A-PRAS LOGO
+  ======================================================= */
+
+  .apras-logo {
+    width: 110px;
+    height: 110px;
+  }
+
+
+  /* =======================================================
+     BLUE DESCRIPTION
+  ======================================================= */
+
+  .apras-description {
+    width: 100%;
+
+    min-height: 56px;
+
+    padding: 11px 10px;
+
+    font-size: 10px;
+
+    line-height: 1.7;
+  }
+
+
+  /* =======================================================
+     GLOBE
+  ======================================================= */
+
+  .hero-globe {
+    display: none !important;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .hero-content {
+    padding: 22px 10px 25px;
+  }
+
+  .hero-content h1 {
+    font-size: 21px;
+  }
+
+  .hero-content h2 {
+    font-size: 13px;
+  }
+
+  .apras-content {
+    margin-top: 18px;
+
+    gap: 10px;
+  }
+
+  .apras-logo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .apras-description {
+    min-height: 54px;
+
+    padding: 10px 8px;
+
+    font-size: 9px;
+  }
+
+  .hero-people {
+    opacity: 0.88 !important;
+
+    filter: brightness(0.72);
+  }
+
+  .hero-globe {
+    display: none !important;
+  }
+}
+
+
+/* ------------------------------------------------------------------------------------------------------------------------------*/
+
+/* =========================================================
+   RESEARCH SUPPORT SECTION
+========================================================= */
+
+.research-support {
+  width: 100%;
+  background: #ffffff;
+  padding: 26px 20px 15px;
+  text-align: center;
+}
+
+
+/* =========================================================
+   DISCOUNT CARD
+========================================================= */
+
+.discount-card {
+  position: relative;
+
+  width: 100%;
+  max-width: 880px;
+
+  margin: 0 auto;
+
+  padding: 20px 15px 14px;
+
+  background: #ffffdf;
+
+  border-radius: 15px;
+}
+
+
+/* =========================================================
+   YELLOW DISCOUNT TITLE
+========================================================= */
+
+.discount-title {
+  position: absolute;
+
+  top: -10px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 210px;
+
+  padding: 5px 14px;
+
+  background: #ffd21c;
+
+  color: #222222;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  line-height: 1.4;
+
+  white-space: nowrap;
+
+  clip-path: polygon(
+    0 50%,
+    7% 0,
+    93% 0,
+    100% 50%,
+    93% 100%,
+    7% 100%
+  );
+}
+
+.discount-title strong {
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   DISCOUNT CONTENT
+========================================================= */
+
+.discount-content {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 22px;
+}
+
+
+/* =========================================================
+   COUPON WRAPPER
+========================================================= */
+
+.coupon-wrapper {
+  flex: 0 0 235px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  position: relative;
+}
+
+
+/* =========================================================
+   COUPON WHITE BOX
+========================================================= */
+
+.coupon-box {
+  position: relative;
+
+  width: 235px;
+  height: 52px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 12px;
+
+  background: #ffffff;
+
+  border: 2px solid #eeeeee;
+
+  border-radius: 8px 8px 6px 6px;
+
+  z-index: 2;
+}
+
+
+/* =========================================================
+   COUPON CODE
+========================================================= */
+
+.coupon-code {
+  font-family: Arial, Helvetica, sans-serif;
+
+  font-size: 28px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+
+  color: #111111;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   COPY BUTTON
+========================================================= */
+
+.copy-button {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  flex-shrink: 0;
+
+  z-index: 3;
+}
+
+
+/* Actual copy-icon.png */
+
+.copy-button img {
+  width: 22px;
+  height: 22px;
+
+  object-fit: contain;
+}
+
+
+/* Click effect */
+
+.copy-button:active {
+  transform: scale(0.92);
+}
+
+
+/* =========================================================
+   ORANGE COUPON STRIP
+========================================================= */
+
+.coupon-note {
+  position: relative;
+
+  width: 235px;
+  height: 14px;
+
+  margin-top: -1px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #ffbf28;
+
+  color: #111111;
+
+  font-size: 7px;
+
+  font-weight: 700;
+
+  line-height: 14px;
+
+  white-space: nowrap;
+
+  border-radius: 0 0 7px 7px;
+
+  z-index: 1;
+}
+
+
+/* =========================================================
+   INFORMATION
+========================================================= */
+
+.discount-info {
+  flex: 1;
+
+  text-align: left;
+}
+
+.discount-info p {
+  margin: 0 0 9px;
+
+  color: #333333;
+
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.discount-info p:last-child {
+  margin-bottom: 0;
+}
+
+.discount-info span {
+  margin-right: 5px;
+
+  color: #e6a900;
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   RESEARCH HEADING
+========================================================= */
+
+.research-heading {
+  margin-top: 25px;
+}
+
+.research-heading h2 {
+  margin: 0;
+
+  color: #111111;
+
+  font-size: 24px;
+
+  font-weight: 700;
+
+  line-height: 1.4;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .research-support {
+    padding: 25px 15px 40px;
+  }
+
+
+  .discount-card {
+    max-width: 470px;
+  }
+
+
+  .discount-content {
+    gap: 15px;
+  }
+
+
+  .coupon-wrapper {
+    flex-basis: 210px;
+  }
+
+
+  .coupon-box {
+    width: 210px;
+  }
+
+
+  .coupon-note {
+    width: 210px;
+  }
+
+
+  .coupon-code {
+    font-size: 25px;
+  }
+
+
+  .discount-info p {
+    font-size: 7.5px;
+  }
+
+
+  .research-heading h2 {
+    font-size: 22px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 560px) {
+
+  .research-support {
+    padding: 24px 12px 35px;
+  }
+
+
+  .discount-card {
+    max-width: 430px;
+
+    padding: 22px 12px 14px;
+
+    border-radius: 13px;
+  }
+
+
+  /*
+    Coupon + information stack vertically.
+  */
+
+  .discount-content {
+    flex-direction: column;
+
+    gap: 12px;
+  }
+
+
+  .coupon-wrapper {
+    width: 100%;
+
+    flex-basis: auto;
+  }
+
+
+  /* =======================================================
+     MOBILE COUPON
+  ======================================================= */
+
+  .coupon-box {
+    width: 100%;
+
+    max-width: 280px;
+
+    height: 54px;
+
+    padding: 0 12px;
+  }
+
+
+  .coupon-note {
+    width: 100%;
+
+    max-width: 280px;
+
+    height: 15px;
+
+    margin-top: -1px;
+
+    font-size: 7px;
+
+    line-height: 15px;
+
+    border-radius: 0 0 7px 7px;
+  }
+
+
+  .coupon-code {
+    font-size: 27px;
+  }
+
+
+  .copy-button {
+    width: 34px;
+    height: 34px;
+  }
+
+
+  .copy-button img {
+    width: 22px;
+    height: 22px;
+  }
+
+
+  /* =======================================================
+     INFORMATION
+  ======================================================= */
+
+  .discount-info {
+    width: 100%;
+
+    padding: 0 8px;
+
+    text-align: left;
+  }
+
+
+  .discount-info p {
+    font-size: 9px;
+
+    line-height: 1.6;
+  }
+
+
+  /* =======================================================
+     RESEARCH HEADING
+  ======================================================= */
+
+  .research-heading {
+    margin-top: 24px;
+  }
+
+
+  .research-heading h2 {
+    font-size: 21px;
+
+    line-height: 1.5;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .discount-title {
+    width: 200px;
+
+    font-size: 9px;
+  }
+
+
+  .discount-title strong {
+    font-size: 12px;
+  }
+
+
+  .coupon-box {
+    max-width: 250px;
+
+    height: 52px;
+  }
+
+
+  .coupon-note {
+    max-width: 250px;
+
+    height: 14px;
+
+    font-size: 6.5px;
+
+    line-height: 14px;
+  }
+
+
+  .coupon-code {
+    font-size: 24px;
+  }
+
+
+  .copy-button img {
+    width: 20px;
+    height: 20px;
+  }
+
+
+  .discount-info p {
+    font-size: 8px;
+  }
+
+  .research-heading h2 {
+    font-size: 19px;
+  }
+}
+
